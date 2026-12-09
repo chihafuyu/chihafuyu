@@ -24,6 +24,7 @@
 - **[App-Bundle-Installer](https://github.com/chihafuyu/App-Bundle-Installer)** — Interactive PowerShell CLI for installing `.apkm`, `.apks`, `.xapk`, and `.zip` bundles via ADB.
 - **[Universal-PR-Builder](https://github.com/chihafuyu/Universal-PR-Builder)** — GitHub Actions workflow for building Morphe Patcher-based PRs, mainly for unreleased test builds.
 - **[Android-SDK-Installer](https://github.com/chihafuyu/Android-SDK-Installer)** — Automates Android SDK core installation without the heavy Android Studio IDE.
+- **[CHF-Ad-Block](https://github.com/chihafuyu/CHF-Ad-Block)** — Supplementary AdGuard/DNS filter list for mobile ads, tracking, and telemetry; ESP32-friendly and tool-maintained.
 
 <p align="center"><a href="https://github.com/chihafuyu?tab=repositories">Browse all repositories →</a></p>
 

@@ -153,7 +153,7 @@ jobs:
                 ["Cutoff",                 cutoff.toISOString()],
                 ["Completed runs in repo", String(runs.length)],
                 ["Expired (eligible)",     String(candidates.length)],
-                ["Deleted",                String(deleted)],
+                [dryRun ? "Would delete" : "Deleted", String(deleted)],
                 ["Skipped (already gone)", String(skipped)],
                 ["Failed",                 String(failed)],
                 ["Deferred to next run",   String(remaining)],
@@ -161,7 +161,7 @@ jobs:
               .write();
 
             core.info(
-              `Done: ${deleted} deleted, ${skipped} skipped, ${failed} failed, ${remaining} deferred.`
+              `Done: ${deleted} ${dryRun ? "would delete" : "deleted"}, ${skipped} skipped, ${failed} failed, ${remaining} deferred.`
             );
 
             if (failed > 0 && deleted === 0) {
